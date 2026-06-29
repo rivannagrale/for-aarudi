@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display:wght@600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Poppins,sans-serif;
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #F8C8DC,
+        #B6D9F8,
+        #EADCF8,
+        #FFF3B0,
+        #CDECCF
+    );
+
+    background-size:400% 400%;
+
+    animation:bg 12s ease infinite;
+
+}
+
+.hero{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.glass-card{
+
+    width:750px;
+
+    padding:70px;
+
+    border-radius:35px;
+
+    background:rgba(255,255,255,.35);
+
+    backdrop-filter:blur(18px);
+
+    text-align:center;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.15);
+
+    animation:fade 1.2s ease;
+}
+
+h1{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:72px;
+
+    color:#ff4d94;
+
+    margin-bottom:25px;
+}
+
+.subtitle{
+
+    font-size:23px;
+
+    color:#3d4b63;
+
+    line-height:1.8;
+
+    margin-bottom:45px;
+}
+
+.journey-btn{
+
+    background:#ff4d94;
+
+    color:white;
+
+    border:none;
+
+    padding:18px 50px;
+
+    font-size:20px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    transition:.4s;
+}
+
+.journey-btn:hover{
+
+    transform:translateY(-5px);
+
+    background:#ff2f7a;
+
+    box-shadow:0 15px 30px rgba(255,77,148,.35);
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(50px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes bg{
+
+0%{
+
+background-position:0% 50%;
+
+}
+
+50%{
+
+background-position:100% 50%;
+
+}
+
+100%{
+
+background-position:0% 50%;
+
+}
+
+}
